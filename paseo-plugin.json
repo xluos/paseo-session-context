@@ -1,0 +1,9 @@
+{
+  "id": "session-context",
+  "name": "引用历史会话",
+  "description": "在输入框附件中选择任意历史前台会话作为背景上下文（零唤醒、不重建老缓存）。",
+  "requirements": {
+    "paseo": ">=0.18.0",
+    "app": ">=0.18.0"
+  }
+}
